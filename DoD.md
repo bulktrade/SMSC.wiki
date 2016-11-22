@@ -4,7 +4,7 @@ Definition of "Done":
 * Integration Tests (with e2e protractor) <- if possible
 * PO Review (with video)
 * Code review with developer that have similar skills <- if possible
-* Create issue on GitHub and set the right label etc. and update it if the work and PO review is done  <- if possible, not for screens
+* Create an feature issue on GitHub and set the right label etc. and update it if the work and PO review is done  <- if possible, not for screens
 * Comment your code <- if possible
 * Create documentation if possible under: https://github.com/bulktrade/SMSC/wiki/Docs
 
