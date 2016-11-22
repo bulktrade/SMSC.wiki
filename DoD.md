@@ -1,6 +1,9 @@
 Definition of "Done":
 
-* Unit Tests;
-* Integration Tests;
-* PO Review;
-* Code review.
+* Unit Tests (TypeScript, NodeJs stuff, Java etc.)
+* Integration Tests (with e2e protractor)
+* PO Review (with video)
+* Code review with developer that have similar skills 
+* Create issue on GitHub and set the right label etc.
+
+Sub tasks has to be created for every DoD point.
