@@ -1,1 +1,1 @@
-# Docs
+## Documentation of SMSC
