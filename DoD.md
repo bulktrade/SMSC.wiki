@@ -5,5 +5,6 @@ Definition of "Done":
 * PO Review (with video)
 * Code review with developer that have similar skills <- if possible
 * Create issue on GitHub and set the right label etc. and update it if the work and PO review is done  <- if possible, not for screens
+* Create documentation if possible under: https://github.com/bulktrade/SMSC/wiki/ 
 
 Sub tasks has to be created for every DoD point.
