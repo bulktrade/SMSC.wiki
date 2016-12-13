@@ -10,11 +10,11 @@
 * **Method:**
   `POST`
 
-*  **URL Params**  
+* **URL Params**  
   None
 
 * **Data Params**  
-  **Required:**  
+  * **Required:**  
   `{ username : [string], password : [string] }`
 
 * **Success Response:**  
@@ -42,7 +42,7 @@
   `POST`
 
 * **Data Params**  
-  **Required:**  
+  * **Required:**  
   `{ expiredToken : [string], refreshToken : [string] }`
 
 * **Success Response:**  
