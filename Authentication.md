@@ -10,6 +10,9 @@
 * **Method:**
   `POST`
 
+*  **URL Params**  
+  None
+
 * **Data Params**  
   **Required:**  
   `{ username : [string], password : [string] }`
@@ -34,6 +37,9 @@
 
 * **Method:**  
   `PUT`
+
+* **Method:**
+  `POST`
 
 * **Data Params**  
   **Required:**  
