@@ -11,20 +11,17 @@
   `POST`
 
 * **Data Params**  
-  **Required:**
-  `{
-    username : [string],
-    password : [string]
-  }`
+  **Required:**  
+  `{ username : [string], password : [string] }`
 
-* **Success Response:**
-  * **Code:** 200 OK <br />
-    **Content:** `{ token : [string], refreshToken : [string] }`
+* **Success Response:**  
+  * **Code:** 200 OK <br />  
+  **Content:** `{ token : [string], refreshToken : [string] }`
 
-* **Error Response:**
+* **Error Response:**  
   * **Code:** 401 UNAUTHORIZED <br />
 
-* **Sample Call:**
+* **Sample Call:**  
   `curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token`  
 
 
@@ -32,27 +29,24 @@
 
 ### Receive refreshed Access token using valid Refresh token
 
-* **URL**
+* **URL**  
   /rest/auth/token
 
-* **Method:**
+* **Method:**  
   `PUT`
 
-* **Data Params**
-  **Required:**
-  `{
-    expiredToken : [string],
-    refreshToken : [string]
-  }`
+* **Data Params**  
+  **Required:**  
+  `{ expiredToken : [string], refreshToken : [string] }`
 
-* **Success Response:**
-  * **Code:** 200 OK <br />
-    **Content:** `{ refreshedToken : [string]}`
+* **Success Response:**  
+  * **Code:** 200 OK <br />  
+  **Content:** `{ refreshedToken : [string]}`
 
-* **Error Response:**
+* **Error Response:**  
   * **Code:** 401 UNAUTHORIZED <br />
 
-* **Sample Call:**
+* **Sample Call:**  
   `curl -X PUT -H "Content-Type: application/json" -d '{"token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTMxNjUsImV4cCI6MTQ4MTY0Mjc5M30.snx5TnaJ3baoKOwhDCBl8YKYCRCIvasDbSqsI8qHyrDkFjNu7lzIwlH9gUa-vxNfP3xm-elZM6OC2HxomHaUvQ",
   "refreshToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTM0MjIsImV4cCI6MTQ4MTcyNTU5M30.2y6jkpg9hqFaHoDJ7eU4LCbRWjXENRPfGZtV0N3SKU1RBwSH5bujq2Fnq9jFOxvVbJETeGs7VGL9QqjpAnXkZ"}' http://localhost:8080/rest/auth/token`
 
