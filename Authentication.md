@@ -1,4 +1,4 @@
-Documentation for JWT authentication
+# Documentation for JWT authentication
 
 **Get tokens**
   Receive new Access and Refresh tokens
