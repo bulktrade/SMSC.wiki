@@ -12,10 +12,10 @@
 
 * **Data Params**
   **Required:**
-  {
+  '{
     username : [string],
     password : [string]
-  }
+  }'
 
 * **Success Response:**
   * **Code:** 200 OK <br />
