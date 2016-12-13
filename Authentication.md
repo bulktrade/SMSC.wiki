@@ -10,7 +10,7 @@
 * **Method:**
   `POST`
 
-* **Data Params**
+* **Data Params**  
   **Required:**
   `{
     username : [string],
