@@ -5,7 +5,7 @@
 ### Receive new Access and Refresh tokens using valid credentials
 
 * **URL**  
-/rest/auth/token
+ * /rest/auth/token
 
 * **Method:**  
   `POST`
@@ -19,7 +19,7 @@
 
 * **Success Response:**  
   * **Code:** 200 OK <br />  
-  **Content**: `{ token : [string], refreshToken : [string] }`
+  * **Content**: `{ token : [string], refreshToken : [string] }`
 
 * **Error Response:**  
   * **Code:** 401 UNAUTHORIZED <br />
