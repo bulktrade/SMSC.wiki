@@ -26,8 +26,7 @@
 
 * **Sample Call:**
   ```curl
-  curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}' http://localhost:8080/rest/auth/token
-
+  curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}' http://localhost:8080/rest/auth/token  
 
 
 ## Get tokens
