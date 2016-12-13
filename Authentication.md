@@ -5,13 +5,13 @@
 ### Receive new Access and Refresh tokens using valid credentials
 
 * **URL**  
- */rest/auth/token
+ * /rest/auth/token
 
 * **Method:**  
-  `POST`
+  * `POST`
 
 * **URL Params**  
-  None
+  * None
 
 * **Data Params**  
   * **Required:**  
@@ -25,7 +25,7 @@
   * **Code:** 401 UNAUTHORIZED <br />
 
 * **Sample Call:**  
-  `curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token`  
+  * `curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token`  
 
 
 ## Get refreshed token
@@ -33,13 +33,13 @@
 ### Receive refreshed Access token using valid Refresh token
 
 * **URL**  
-  /rest/auth/token
+  * /rest/auth/token
 
 * **Method:**  
-  `PUT`
+  * `PUT`
 
 * **URL Params**  
-  None
+  * None
 
 * **Data Params**  
   * **Required:**  
@@ -53,6 +53,6 @@
   * **Code:** 401 UNAUTHORIZED <br />
 
 * **Sample Call:**  
-  `curl -X PUT -H "Content-Type: application/json" -d '{"token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTMxNjUsImV4cCI6MTQ4MTY0Mjc5M30.snx5TnaJ3baoKOwhDCBl8YKYCRCIvasDbSqsI8qHyrDkFjNu7lzIwlH9gUa-vxNfP3xm-elZM6OC2HxomHaUvQ",
+  * `curl -X PUT -H "Content-Type: application/json" -d '{"token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTMxNjUsImV4cCI6MTQ4MTY0Mjc5M30.snx5TnaJ3baoKOwhDCBl8YKYCRCIvasDbSqsI8qHyrDkFjNu7lzIwlH9gUa-vxNfP3xm-elZM6OC2HxomHaUvQ",
   "refreshToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTM0MjIsImV4cCI6MTQ4MTcyNTU5M30.2y6jkpg9hqFaHoDJ7eU4LCbRWjXENRPfGZtV0N3SKU1RBwSH5bujq2Fnq9jFOxvVbJETeGs7VGL9QqjpAnXkZ"}' http://localhost:8080/rest/auth/token`
 
