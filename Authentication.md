@@ -15,13 +15,13 @@
 
 * **Data Params**  
   * **Required:**  
-  `{ username : [string], password : [string] }`
+  `{ "username" : [string], "password" : [string] }`
 
 * **Success Response:**  
   * **Code:**  
   200 OK <br />  
   * **Content:**  
-  `{ token : [string], refreshToken : [string] }`
+  `{ "token" : [string], "refreshToken" : [string] }`
 
 * **Error Response:**  
   * **Code:**  
@@ -46,13 +46,13 @@
 
 * **Data Params**  
   * **Required:**  
-  `{ expiredToken : [string], refreshToken : [string] }`
+  `{ "expiredToken" : [string], "refreshToken" : [string] }`
 
 * **Success Response:**  
   * **Code:**  
   200 OK <br />  
   * **Content:**  
-  `{ refreshedToken : [string]}`
+  `{ "refreshedToken" : [string]}`
 
 * **Error Response:**  
   * **Code:**  
