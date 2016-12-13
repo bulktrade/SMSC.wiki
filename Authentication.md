@@ -18,7 +18,7 @@
   }
 
 * **Success Response:**
-* **Code:** 200 OK <br />
+  * **Code:** 200 OK <br />
     **Content:** `{ token : [string], refreshToken : [string] }`
 
 * **Error Response:**
