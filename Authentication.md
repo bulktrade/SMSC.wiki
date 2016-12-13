@@ -1,6 +1,7 @@
 # Documentation for JWT authentication
 
-**Get tokens**
+## Get tokens
+
   Receive new Access and Refresh tokens
 
 * **URL**
