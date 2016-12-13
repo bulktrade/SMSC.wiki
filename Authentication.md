@@ -51,7 +51,7 @@
 * **Success Response:**  
   * **Code:**  
   200 OK <br />  
-  **Content:**  
+  * **Content:**  
   `{ refreshedToken : [string]}`
 
 * **Error Response:**  
