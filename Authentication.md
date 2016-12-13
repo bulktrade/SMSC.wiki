@@ -2,7 +2,7 @@
 
 ## Get tokens
 
-  Receive new Access and Refresh tokens
+### Receive new Access and Refresh tokens using valid credentials
 
 * **URL**
   /rest/auth/token
@@ -28,30 +28,31 @@
   'curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token'  
 
 
-## Get tokens
+## Get refreshed token
 
-  Receive new Access and Refresh tokens
+### Receive refreshed Access token using valid Refresh token
 
 * **URL**
   /rest/auth/token
 
 * **Method:**
-  `POST`
+  `PUT`
 
 * **Data Params**
   **Required:**
   {
-    username : [string],
-    password : [string]
+    expiredToken : [string],
+    refreshToken : [string]
   }
 
 * **Success Response:**
   * **Code:** 200 OK <br />
-    **Content:** `{ token : [string], refreshToken : [string] }`
+    **Content:** `{ refreshedToken : [string]}`
 
 * **Error Response:**
   * **Code:** 401 UNAUTHORIZED <br />
 
 * **Sample Call:**
-  ```curl
-  curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}' http://localhost:8080/rest/auth/token
+  'curl -X PUT -H "Content-Type: application/json" -d '{"token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTMxNjUsImV4cCI6MTQ4MTY0Mjc5M30.snx5TnaJ3baoKOwhDCBl8YKYCRCIvasDbSqsI8qHyrDkFjNu7lzIwlH9gUa-vxNfP3xm-elZM6OC2HxomHaUvQ",
+  "refreshToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTM0MjIsImV4cCI6MTQ4MTcyNTU5M30.2y6jkpg9hqFaHoDJ7eU4LCbRWjXENRPfGZtV0N3SKU1RBwSH5bujq2Fnq9jFOxvVbJETeGs7VGL9QqjpAnXkZ"}' http://localhost:8080/rest/auth/token'
+
