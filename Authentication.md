@@ -7,7 +7,7 @@
 * **URL**  
 /rest/auth/token
 
-* **Method:**
+* **Method:**  
   `POST`
 
 * **URL Params**  
@@ -19,7 +19,7 @@
 
 * **Success Response:**  
   * **Code:** 200 OK <br />  
-  Content: `{ token : [string], refreshToken : [string] }`
+  **Content**: `{ token : [string], refreshToken : [string] }`
 
 * **Error Response:**  
   * **Code:** 401 UNAUTHORIZED <br />
@@ -38,8 +38,8 @@
 * **Method:**  
   `PUT`
 
-* **Method:**
-  `POST`
+* **URL Params**  
+  None
 
 * **Data Params**  
   * **Required:**  
