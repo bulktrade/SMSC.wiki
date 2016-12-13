@@ -18,8 +18,10 @@
   `{ username : [string], password : [string] }`
 
 * **Success Response:**  
-  * **Code:** 200 OK <br />  
-  * **Content**: `{ token : [string], refreshToken : [string] }`
+  * **Code:**  
+  200 OK <br />  
+  * **Content:**  
+  `{ token : [string], refreshToken : [string] }`
 
 * **Error Response:**  
   * **Code:** 401 UNAUTHORIZED <br />
