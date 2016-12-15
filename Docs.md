@@ -4,8 +4,9 @@
 
 ### Receive new Access and Refresh tokens using valid credentials                                     
 
-|**URL**             |`/rest/auth/token`                                                                                |
+|                    |                                                                                                  |
 |:------------------:|--------------------------------------------------------------------------------------------------|
+|**URL**             |`/rest/auth/token`                                                                                |
 |**Method**          |`POST`                                                                                            |
 |**URL Params**      |None                                                                                              |
 |**Data Params**     |**Required:**  `{ "username" : [string], "password" : [string] }`                                 |                                                          
