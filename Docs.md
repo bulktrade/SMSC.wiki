@@ -1,17 +1,16 @@
 # Documentation of SMSC
 
 ## Documentation for JWT authentication
-|                |                                                             |
-|:--------------:|:-----------------------------------------------------------:|
 |  **Title**         |Receive new Access and Refresh tokens using valid credentials|
-|                |                                                              |
-| **URL**           |`/rest/auth/token`                                             |
-|Method          |`POST`                                                       |
-|URL Params      |None                                                          |
-|Data Params     | **Required:**  `{ "username" : [string], "password" : [string] }` |                                                          
-|Success Response|                                                             |
-|Error Response  |                                                             |
-|Sample Call     |                                                             |
+|:------------------:|:-----------------------------------------------------------:|
+|                    |                                                              |
+| **URL**            |`/rest/auth/token`                                             |
+|**Method**          |`POST`                                                       |
+|**URL Params**      |None                                                          |
+|**Data Params**     | **Required:**  `{ "username" : [string], "password" : [string] }` |                                                          
+|**Success Response**| **Code:**  200 OK <br />        **Content:**  `{ "token" : [string], "refreshToken" : [string] }`  |                                                   
+|**rror Response**   |                                                             |
+|**Sample Call**     |                                                             |
 
 ### Get tokens
 
