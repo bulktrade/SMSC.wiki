@@ -3,10 +3,11 @@
 ## Documentation for JWT authentication
 |  Title         |Receive new Access and Refresh tokens using valid credentials|
 |:--------------:|:-----------------------------------------------------------:|
-| URL            |/rest/auth/token                                             |
+| URL            |`/rest/auth/token`                                             |
 |Method          |`POST`                                                       |
-|URL Params      |                                                             |
-|Data Params     |                                                             |
+|URL Params      |None                                                          |
+|Data Params     |* **Required:**  
+  `{ "username" : [string], "password" : [string] }`                                                             |
 |Success Response|                                                             |
 |Error Response  |                                                             |
 |Sample Call     |                                                             |
