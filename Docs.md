@@ -2,15 +2,15 @@
 
 ## Documentation for JWT authentication
 
-|Title               |Receive new Access and Refresh tokens using valid credentials|
-|:------------------:|-------------------------------------------------------------|
-|**URL**             |`/rest/auth/token`                                             |
-|**Method**          |`POST`                                                       |
-|**URL Params**      |None                                                          |
-|**Data Params**     | **Required:**  `{ "username" : [string], "password" : [string] }` |                                                          
+|Title               |Receive new Access and Refresh tokens using valid credentials                                     |
+|:------------------:|--------------------------------------------------------------------------------------------------|
+|**URL**             |`/rest/auth/token`                                                                                |
+|**Method**          |`POST`                                                                                            |
+|**URL Params**      |None                                                                                              |
+|**Data Params**     | **Required:**  `{ "username" : [string], "password" : [string] }`                                |                                                          
 |**Success Response**| **Code:**  200 OK <br />        **Content:**  `{ "token" : [string], "refreshToken" : [string] }`|                                                     
-|**Error Response**   |**Code:**  401 UNAUTHORIZED <br />                             |
-|**Sample Call**     | `curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token`|                                                            
+|**Error Response**  |**Code:**  401 UNAUTHORIZED <br />                                                                |
+|**Sample Call**     | `curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token`                                                                  |                                                            
 
 ### Get tokens
 
