@@ -4,7 +4,7 @@
 
 ### Receive new Access and Refresh tokens using valid credentials                                     
 
-|Title               |                                      
+|Title               |                                       
 |:------------------:|--------------------------------------------------------------------------------------------------|
 |**URL**             |`/rest/auth/token`                                                                                |
 |**Method**          |`POST`                                                                                            |
