@@ -5,7 +5,7 @@
 <table>
   <tbody>
     <tr>
-      <td>Key 1</td>
+      <td>**URL**</td>
       <td>Value 1</td>
     </tr>
     <tr>
