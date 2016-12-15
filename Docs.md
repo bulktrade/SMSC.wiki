@@ -6,8 +6,7 @@
 | URL            |`/rest/auth/token`                                             |
 |Method          |`POST`                                                       |
 |URL Params      |None                                                          |
-|Data Params     |* **Required:**  
-  `{ "username" : [string], "password" : [string] }`                                                             |
+|Data Params     |* **Required:**  `{ "username" : [string], "password" : [string] }` |                                                          
 |Success Response|                                                             |
 |Error Response  |                                                             |
 |Sample Call     |                                                             |
