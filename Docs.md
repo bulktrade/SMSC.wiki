@@ -1,10 +1,10 @@
 # Documentation of SMSC
 
-|## Documentation for JWT authentication
-|
-|### Get tokens
-|
-|#### Receive new Access and Refresh tokens using valid credentials
+## Documentation for JWT authentication
+
+### Get tokens
+
+#### Receive new Access and Refresh tokens using valid credentials
 
 * **URL**  
  * /rest/auth/token
