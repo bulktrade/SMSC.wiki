@@ -1,9 +1,7 @@
 # Documentation of SMSC
 
 ## Documentation for JWT authentication
-
 ### Receive new Access and Refresh tokens using valid credentials  
-
 <table>
   <tbody>
     <tr>
@@ -36,9 +34,7 @@
     </tr>
   </tbody>
 </table>                                   
-
 ### Receive refreshed Access token using valid Refresh token
-
 <table>
   <tbody>
     <tr>
@@ -71,7 +67,6 @@
     </tr>
   </tbody>
 </table>
-
 ### Notes
 #### Default application properties, used for JWT authentication (can be changed through System properties):
 1. jwt.header=X-Authorization
@@ -79,9 +74,7 @@
 3. jwt.expiration=3600 (Access token lives 1 hour, Refresh token - 1 day)
 
 ## Documentation for REST API CRUD methods
-
 ### User CRUD
-
 #### Create User
 <table>
   <tbody>
