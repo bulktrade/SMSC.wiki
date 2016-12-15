@@ -77,3 +77,41 @@
 1. jwt.header=X-Authorization
 2. jwt.secret=smsc.io
 3. jwt.expiration=3600 (Access token lives 1 hour, Refresh token - 1 day)
+
+## Documentation for REST API CRUD methods
+
+### User CRUD
+
+#### Create User
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
