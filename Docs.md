@@ -1,6 +1,6 @@
 # Documentation of SMSC
 
-## Documentation for JWT authentication
+## Documentation of JWT authentication
 ### Receive new Access and Refresh tokens using valid credentials  
 <table>
   <tbody>
@@ -73,7 +73,7 @@
 2. jwt.secret=smsc.io
 3. jwt.expiration=3600 (Access token lives 1 hour, Refresh token - 1 day)
 
-## Documentation for REST API CRUD methods
+## Documentation of REST API CRUD methods
 ### User CRUD methods
 #### Create user
 <table>
