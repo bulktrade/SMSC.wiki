@@ -74,7 +74,7 @@
 3. jwt.expiration=3600 (Access token lives 1 hour, Refresh token - 1 day)
 
 ## Documentation for REST API CRUD methods
-### User CRUD
+### User CRUD methods
 #### Create user
 <table>
   <tbody>
@@ -240,8 +240,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### Role CRUD methods
+#### Create role
 <table>
   <tbody>
     <tr>
@@ -274,7 +274,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update role
 <table>
   <tbody>
     <tr>
@@ -307,7 +307,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one role
 <table>
   <tbody>
     <tr>
@@ -340,7 +340,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all roles
 <table>
   <tbody>
     <tr>
@@ -373,7 +373,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete role
 <table>
   <tbody>
     <tr>
@@ -406,8 +406,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### Permission CRUD methods
+#### Create permission
 <table>
   <tbody>
     <tr>
@@ -440,7 +440,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update permission
 <table>
   <tbody>
     <tr>
@@ -473,7 +473,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one permission
 <table>
   <tbody>
     <tr>
@@ -506,7 +506,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all permissions
 <table>
   <tbody>
     <tr>
@@ -539,7 +539,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete permission
 <table>
   <tbody>
     <tr>
@@ -572,8 +572,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### Customer CRUD methods
+#### Create customer
 <table>
   <tbody>
     <tr>
@@ -606,7 +606,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update customer
 <table>
   <tbody>
     <tr>
@@ -639,7 +639,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one customer
 <table>
   <tbody>
     <tr>
@@ -672,7 +672,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all customers
 <table>
   <tbody>
     <tr>
@@ -705,7 +705,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete customer
 <table>
   <tbody>
     <tr>
@@ -738,8 +738,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### CustomerContact CRUD methods
+#### Create customerContact
 <table>
   <tbody>
     <tr>
@@ -772,7 +772,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update customerContact
 <table>
   <tbody>
     <tr>
@@ -805,7 +805,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one customerContact
 <table>
   <tbody>
     <tr>
@@ -838,7 +838,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all customerContacts
 <table>
   <tbody>
     <tr>
@@ -871,7 +871,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete customerContact
 <table>
   <tbody>
     <tr>
@@ -904,8 +904,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### CrudClassMetaData CRUD methods
+#### Create crudClassMetaData
 <table>
   <tbody>
     <tr>
@@ -938,7 +938,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update crudClassMetaData
 <table>
   <tbody>
     <tr>
@@ -971,7 +971,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one crudClassMetaData
 <table>
   <tbody>
     <tr>
@@ -1004,7 +1004,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all crudClassMetaData's
 <table>
   <tbody>
     <tr>
@@ -1037,7 +1037,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete crudClassMetaData
 <table>
   <tbody>
     <tr>
@@ -1070,8 +1070,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### CrudMetaFormData CRUD methods
+#### Create crudMetaFormData
 <table>
   <tbody>
     <tr>
@@ -1104,7 +1104,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update crudMetaFormData
 <table>
   <tbody>
     <tr>
@@ -1137,7 +1137,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one crudMetaFormData
 <table>
   <tbody>
     <tr>
@@ -1170,7 +1170,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all crudMetaFormData's
 <table>
   <tbody>
     <tr>
@@ -1203,7 +1203,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete crudMetaFormData
 <table>
   <tbody>
     <tr>
@@ -1236,8 +1236,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### CrudMetaGridData CRUD methods
+#### Create crudMetaGridData
 <table>
   <tbody>
     <tr>
@@ -1270,7 +1270,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update crudMetaGridData
 <table>
   <tbody>
     <tr>
@@ -1303,7 +1303,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one crudMetaGridData
 <table>
   <tbody>
     <tr>
@@ -1336,7 +1336,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all crudMetaGridData's
 <table>
   <tbody>
     <tr>
@@ -1369,7 +1369,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete crudMetaGridData
 <table>
   <tbody>
     <tr>
@@ -1402,8 +1402,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### MetaDataPropertyBindingParameter CRUD methods
+#### Create metaDataPropertyBindingParameter
 <table>
   <tbody>
     <tr>
@@ -1436,7 +1436,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update metaDataPropertyBindingParameter
 <table>
   <tbody>
     <tr>
@@ -1469,7 +1469,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one metaDataPropertyBindingParameter
 <table>
   <tbody>
     <tr>
@@ -1502,7 +1502,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all metaDataPropertyBindingParameters
 <table>
   <tbody>
     <tr>
@@ -1535,7 +1535,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete metaDataPropertyBindingParameter
 <table>
   <tbody>
     <tr>
@@ -1568,8 +1568,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### Dashboard CRUD methods
+#### Create dashboard
 <table>
   <tbody>
     <tr>
@@ -1602,7 +1602,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update dashboard
 <table>
   <tbody>
     <tr>
@@ -1635,7 +1635,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one dashboard
 <table>
   <tbody>
     <tr>
@@ -1668,7 +1668,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all dashboards
 <table>
   <tbody>
     <tr>
@@ -1701,7 +1701,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete dashboard
 <table>
   <tbody>
     <tr>
@@ -1734,8 +1734,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### DashboardBox CRUD methods
+#### Create dashboardBox
 <table>
   <tbody>
     <tr>
@@ -1768,7 +1768,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update dashboardBox
 <table>
   <tbody>
     <tr>
@@ -1801,7 +1801,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one dashboardBox
 <table>
   <tbody>
     <tr>
@@ -1834,7 +1834,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all dashboardBoxes
 <table>
   <tbody>
     <tr>
@@ -1867,7 +1867,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete dashboardBox
 <table>
   <tbody>
     <tr>
@@ -1900,8 +1900,8 @@
     </tr>
   </tbody>
 </table>
-### User CRUD
-#### Create user
+### DashboardBoxType CRUD methods
+#### Create dashboardBoxType
 <table>
   <tbody>
     <tr>
@@ -1934,7 +1934,7 @@
     </tr>
   </tbody>
 </table>
-#### Update user
+#### Update dashboardBoxType
 <table>
   <tbody>
     <tr>
@@ -1967,7 +1967,7 @@
     </tr>
   </tbody>
 </table>
-#### Find one user
+#### Find one dashboardBoxType
 <table>
   <tbody>
     <tr>
@@ -2000,7 +2000,7 @@
     </tr>
   </tbody>
 </table>
-#### Find all users
+#### Find all dashboardBoxTypes
 <table>
   <tbody>
     <tr>
@@ -2033,7 +2033,7 @@
     </tr>
   </tbody>
 </table>
-#### Delete user
+#### Delete dashboardBoxType
 <table>
   <tbody>
     <tr>
