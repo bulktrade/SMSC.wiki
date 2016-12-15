@@ -2,64 +2,76 @@
 
 ## Documentation for JWT authentication
 
+### Receive new Access and Refresh tokens using valid credentials  
+
 <table>
   <tbody>
     <tr>
-      <td>**URL**</td>
-      <td>Value 1</td>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/auth/token</code></td>
     </tr>
     <tr>
-      <td>Key 2</td>
-      <td>Value 2</td>
+      <td><strong>Method</strong></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
-      <td>Key 1</td>
-      <td>Value 1</td>
+      <td><strong>URL Params</strong></td>
+      <td>None </td>
     </tr>
     <tr>
-      <td>Key 1</td>
-      <td>Value 1</td>
+      <td><strong>Data Params</strong></td>
+      <td><strong>Required:</strong> <code>{ "username" : [string], "password" : [string] }</code></td>
     </tr>
     <tr>
-      <td>Key 1</td>
-      <td>Value 1</td>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "token" : [string], "refreshToken" : [string] }</code></td>
     </tr>
     <tr>
-      <td>Key 1</td>
-      <td>Value 1</td>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /></td>
     </tr>
     <tr>
-      <td>Key 1</td>
-      <td>Value 1</td>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token</code></td>
+    </tr>
+  </tbody>
+</table>                                   
+
+### Receive refreshed Access token using valid Refresh token
+
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/auth/token</code></td>
     </tr>
     <tr>
-      <td>Key 1</td>
-      <td>Value 1</td>
+      <td><strong>Method</strong></td>
+      <td><code>PUT</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td>None </td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td><strong>Required:</strong> <code>{ "expiredToken" : [string], "refreshToken" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "refreshedToken" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{"expiredToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG 1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTMxNjUsImV4cCI6MTQ4MTY0Mjc5M30.snx5TnaJ3baoKOwhDCBl8YKYCRCIvasDbSqsI8qHyrD    kFjNu7lzIwlH9gUavxNfP3xmelZM6OC2HxomHaUvQ","refreshToken":"eyJhbGciOiJIUzUxMiJ9.eyzdWIiOiJBZG1pbiIsImNyZW F0ZWQiOjE0ODE2MzkxOTM0MjIsImV4cCI6MTQ4MTcyNTU5M30.2y6jkpg9hqFaHoDJ7eU4LCbRWjXENRPfGZtV0N3SKU1RBwSH5bujq2F
+nq9jFOxvVbJETeGs7VGL9QqjpAnXkZ"} 'http://localhost:8080/rest/auth/token</code></td>
     </tr>
   </tbody>
 </table>
-
-### Receive new Access and Refresh tokens using valid credentials                                     
-
-|**URL**             |`/rest/auth/token`                                                                                |
-|:------------------:|--------------------------------------------------------------------------------------------------|
-|**URL**             |`/rest/auth/token`                                                                                |
-|**Method**          |`POST`                                                                                            |
-|**URL Params**      |None                                                                                              |
-|**Data Params**     |**Required:**  `{ "username" : [string], "password" : [string] }`                                 |                                                          
-|**Success Response**|**Code:**  200 OK <br />        **Content:**  `{ "token" : [string], "refreshToken" : [string] }` |                                                     
-|**Error Response**  |**Code:**  401 UNAUTHORIZED <br />                                                                |
-|**Sample Call**     |`curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token`                                                                  |  
-
-|Title               |Receive refreshed Access token using valid Refresh token                                          |
-|:------------------:|--------------------------------------------------------------------------------------------------|
-|**URL**             |`/rest/auth/token`                                                                                |
-|**Method**          |`PUT`                                                                                             |
-|**URL Params**      |None                                                                                              |
-|**Data Params**     |**Required:**  `{ "expiredToken" : [string], "refreshToken" : [string] }`                         |                                                                
-|**Success Response**|**Code:**  200 OK <br />        **Content:**  `{ "refreshedToken" : [string] }`                   |                                                     
-|**Error Response**  |**Code:**  401 UNAUTHORIZED <br />                                                                |
-|**Sample Call**     |`curl -X PUT -H "Content-Type: application/json" -d '{"expiredToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTMxNjUsIm                                              V4cCI6MTQ4MTY0Mjc5M30.snx5TnaJ3baoKOwhDCBl8YKYCRCIvasDbSqsI8qHyrDkFjNu7lzIwl                                                 H9gUa-vx NfP3xm-elZM6OC2HxomHaUvQ","refreshToken": "eyJhbGciOiJIUzUxMiJ9.eyJ                                               zdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTM0MjIsImV4cCI6MTQ4MTcyNTU5M30.2y6                                                      jkpg9hqFaHoDJ7eU4LCbRWjXENRPfGZtV0N3SKU1RBwSH5bujq2Fnq9jFOxvVbJETeGs7VGL9Qqj                                                  pAnXkZ"} 'http://localhost:8080/rest/auth/token`                                                                                                         |                                                           
 
 ### Notes
 #### Default application properties, used for JWT authentication (can be changed through System properties):
