@@ -240,3 +240,1829 @@
     </tr>
   </tbody>
 </table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+### User CRUD
+#### Create user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Update user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find one user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Find all users
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+#### Delete user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code></code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
