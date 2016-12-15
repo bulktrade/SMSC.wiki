@@ -1,7 +1,9 @@
 # Documentation of SMSC
 
 ## Documentation for JWT authentication
-
+|  Title   |Receive new Access and Refresh tokens using valid credentials|
+|:--------:|:-----------------------------------------------------------:|
+| col 1 is |                  left-aligned                               |
 ### Get tokens
 
 #### Receive new Access and Refresh tokens using valid credentials
