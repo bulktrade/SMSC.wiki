@@ -33,9 +33,9 @@
   * `curl -X POST -H "Content-Type: application/json" -d '{"username" : "User", "password" : "password"}'    http://localhost:8080/rest/auth/token`  
 
 
-## Get refreshed token
+### Get refreshed token
 
-### Receive refreshed Access token using valid Refresh token
+#### Receive refreshed Access token using valid Refresh token
 
 * **URL**  
   * /rest/auth/token
@@ -65,8 +65,8 @@
   "refreshToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJBZG1pbiIsImNyZWF0ZWQiOjE0ODE2MzkxOTM0MjIsImV4cCI6MTQ4MTcyNTU5M30.2y6jkpg9hqFaHoDJ7eU4LCbRWjXENRPfGZtV0N3SKU1RBwSH5bujq2Fnq9jFOxvVbJETeGs7VGL9QqjpAnXkZ"}' http://localhost:8080/rest/auth/token`
 
 
-### Notes
-## Default application properties, used for JWT authentication (can be changed through System properties):
+#### Notes
+### Default application properties, used for JWT authentication (can be changed through System properties):
 1. jwt.header=X-Authorization
 2. jwt.secret=smsc.io
 3. jwt.expiration=3600 (Access token lives 1 hour, Refresh token - 1 day)
