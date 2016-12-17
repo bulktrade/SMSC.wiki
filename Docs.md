@@ -2066,3 +2066,6 @@
     </tr>
   </tbody>
 </table>
+
+### Notes
+#### Each request should contain header with valid and not expired Access token. Header name is "X-Authorization" by default and can be changed using System properties.
