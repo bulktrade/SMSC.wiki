@@ -1918,7 +1918,8 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "name" : [string], "type" : [STATUS,CHART], "kind" : [PIE_CHART,SERIAL_CHART,LINE_CHART,BAR_CHART,BUBBLE_CHART,FEEDBACK_STATUS,PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "type" : [STATUS,CHART], "kind" : [PIE_CHART,SERIAL_CHART,LINE_CHART,BAR_CHART,BUBBLE_CHART,FEEDBACK_STATUS,
+PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1951,7 +1952,8 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "name" : [string], "type" : [STATUS,CHART], "kind" : [PIE_CHART,SERIAL_CHART,LINE_CHART,BAR_CHART,BUBBLE_CHART,FEEDBACK_STATUS,PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "type" : [STATUS,CHART], "kind" : [PIE_CHART,SERIAL_CHART,LINE_CHART,BAR_CHART,BUBBLE_CHART,FEEDBACK_STATUS,
+PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
