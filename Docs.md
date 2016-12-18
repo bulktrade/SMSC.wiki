@@ -18,7 +18,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "username" : [string], "password" : [string] }</code></td>
+      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -26,7 +26,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong> <code>{ "message": "Credentials are invalid. Please enter valid username and password" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
