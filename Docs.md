@@ -121,7 +121,7 @@
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
-      <td><code>{ "username" : [string], "password" : [string] }</code></td>
+      <td>`asdasdads`</td>
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
