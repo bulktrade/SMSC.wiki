@@ -92,7 +92,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -125,7 +125,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -158,7 +158,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -191,7 +191,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -224,7 +224,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -258,7 +258,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [A-Z_] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -291,7 +291,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [A-Z_] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -324,7 +324,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -357,7 +357,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -390,7 +390,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -424,7 +424,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [A-Z_] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -457,7 +457,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [A-Z_] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -490,7 +490,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -523,7 +523,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -556,7 +556,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -590,7 +590,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -623,7 +623,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -656,7 +656,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -689,7 +689,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -722,7 +722,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -756,7 +756,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -789,7 +789,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -822,7 +822,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -855,7 +855,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -888,7 +888,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -922,7 +922,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "className" : [string], "titleColumns" : [string], "editable" : [boolean], "query" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -955,7 +955,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "className" : [string], "titleColumns" : [string], "editable" : [boolean], "query" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -988,7 +988,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1021,7 +1021,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1054,7 +1054,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1088,7 +1088,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1121,7 +1121,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1154,7 +1154,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1187,7 +1187,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1220,7 +1220,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1254,7 +1254,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1287,7 +1287,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1320,7 +1320,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1353,7 +1353,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1386,7 +1386,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1420,7 +1420,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "fromProperty" : [string], "toProperty" : [string], "combineOperator" : [AND,OR,NOT], "operator" :  [EQUALS,MORE,LESS,MORE_OR_EQUALS,LESS_OR_EQUALS,MORE_OR_LESS,LIKE,BETWEEN,IS,INSTANCE_OF,MATCHES] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1453,7 +1453,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "fromProperty" : [string], "toProperty" : [string], "combineOperator" : [AND,OR,NOT], "operator" :  [EQUALS,MORE,LESS,MORE_OR_EQUALS,LESS_OR_EQUALS,MORE_OR_LESS,LIKE,BETWEEN,IS,INSTANCE_OF,MATCHES] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1486,7 +1486,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1519,7 +1519,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1552,7 +1552,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1586,7 +1586,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "icon" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1619,7 +1619,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "icon" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1652,7 +1652,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1685,7 +1685,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1718,7 +1718,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1752,7 +1752,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1785,7 +1785,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1818,7 +1818,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1851,7 +1851,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1884,7 +1884,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1918,7 +1918,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "type" : [STATUS,CHART], "kind" : [PIE_CHART,SERIAL_CHART,LINE_CHART,BAR_CHART,BUBBLE_CHART,FEEDBACK_STATUS,PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1951,7 +1951,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "type" : [STATUS,CHART], "kind" : [PIE_CHART,SERIAL_CHART,LINE_CHART,BAR_CHART,BUBBLE_CHART,FEEDBACK_STATUS,PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1984,7 +1984,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -2017,7 +2017,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -2050,7 +2050,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
