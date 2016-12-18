@@ -121,7 +121,7 @@
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
-      <td>`asdasdads`</td>
+      <td><code>asdasdads<code></td>
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
