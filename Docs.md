@@ -80,11 +80,11 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/users</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -113,7 +113,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/users/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -146,7 +146,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/users/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -179,7 +179,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/users/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -212,7 +212,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/users/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -246,7 +246,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/roles</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -279,7 +279,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/roles/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -312,7 +312,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/roles/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -345,7 +345,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/roles/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -378,7 +378,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/roles/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -412,7 +412,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/permissions</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -445,7 +445,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/permissions/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -478,7 +478,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/permissions/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -511,7 +511,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/permissions/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -544,7 +544,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/permissions/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -578,7 +578,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customers</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -611,7 +611,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customers/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -644,7 +644,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customers/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -677,7 +677,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customers/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -710,7 +710,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customers/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -744,7 +744,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customer-contacts</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -777,7 +777,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customer-contacts/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -810,7 +810,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customer-contacts/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -843,7 +843,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customer-contacts/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -876,7 +876,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/customer-contacts/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -910,7 +910,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-class-meta-data</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -943,7 +943,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-class-meta-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -976,7 +976,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-class-meta-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1004,12 +1004,12 @@
     </tr>
   </tbody>
 </table>
-#### Find all crudClassMetaData's
+#### Find all crudClassMetaData
 <table>
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-class-meta-data/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1042,7 +1042,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-class-meta-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1076,7 +1076,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-form-data</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1109,7 +1109,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-form-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1142,7 +1142,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-form-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1170,12 +1170,12 @@
     </tr>
   </tbody>
 </table>
-#### Find all crudMetaFormData's
+#### Find all crudMetaFormData
 <table>
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-form-data/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1208,7 +1208,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-form-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1242,7 +1242,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-grid-data</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1275,7 +1275,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-grid-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1308,7 +1308,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-grid-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1336,12 +1336,12 @@
     </tr>
   </tbody>
 </table>
-#### Find all crudMetaGridData's
+#### Find all crudMetaGridData
 <table>
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-grid-data/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1374,7 +1374,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/crud-meta-grid-data/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1408,7 +1408,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/meta-data-property-binding-parameters</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1441,7 +1441,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/meta-data-property-binding-parameters/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1474,7 +1474,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/meta-data-property-binding-parameters/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1507,7 +1507,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/meta-data-property-binding-parameters/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1540,7 +1540,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/meta-data-property-binding-parameters/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1574,7 +1574,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboards</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1607,7 +1607,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboards/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1644,7 +1644,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboards/:id</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1673,7 +1673,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboards/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1706,7 +1706,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboards/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1740,7 +1740,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-boxes</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1773,7 +1773,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-boxes/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1806,7 +1806,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-boxes/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1839,7 +1839,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-boxes/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1872,7 +1872,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-boxes/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1906,7 +1906,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-box-types</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1939,7 +1939,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-box-types/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1972,7 +1972,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-box-types/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -2005,7 +2005,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-box-types/search/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -2038,7 +2038,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/rest/repository/dashboard-box-types/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
