@@ -121,7 +121,7 @@
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
-      <td><strong>Required: </strong> <code><code> id=[integer] </code></td>
+      <td><strong>Required: </strong> <code><code> id=[integer] </code></code></td>
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
