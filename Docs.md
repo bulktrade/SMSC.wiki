@@ -117,7 +117,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -150,7 +150,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -183,7 +183,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -216,7 +216,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -250,7 +250,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -283,7 +283,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -316,7 +316,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -349,7 +349,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -382,7 +382,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -416,7 +416,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -449,7 +449,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -482,7 +482,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -515,7 +515,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -548,7 +548,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -582,7 +582,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -615,7 +615,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -648,7 +648,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -681,7 +681,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -714,7 +714,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -748,7 +748,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -781,7 +781,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -814,7 +814,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -847,7 +847,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -880,7 +880,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -914,7 +914,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -947,7 +947,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -980,7 +980,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1013,7 +1013,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1046,7 +1046,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1080,7 +1080,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1113,7 +1113,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1146,7 +1146,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1179,7 +1179,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1212,7 +1212,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1246,7 +1246,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1279,7 +1279,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1312,7 +1312,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1345,7 +1345,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1378,7 +1378,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1412,7 +1412,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1445,7 +1445,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1478,7 +1478,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1511,7 +1511,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1544,7 +1544,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1578,7 +1578,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1611,7 +1611,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1640,7 +1640,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -1677,7 +1677,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1710,7 +1710,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1744,7 +1744,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1777,7 +1777,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1810,7 +1810,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1843,7 +1843,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1876,7 +1876,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1910,7 +1910,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1943,7 +1943,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>PUT</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -1976,7 +1976,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -2009,7 +2009,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>GET</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
@@ -2042,7 +2042,7 @@
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>DELETE</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
