@@ -2070,4 +2070,4 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
 </table>
 
 ### Notes
-#### Each request should contain header with valid and not expired Access token. Header name is "X-Authorization" by default and can be changed using System properties(property name - jwt.header).
+#### Each request should contain header with valid and not expired Access token. Header name is "X-Authorization" by default and can be changed using System properties (property name - jwt.header).
