@@ -59,7 +59,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong> <code>{ "message": "Refresh or expired access token is invalid. Please enter valid tokens" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
