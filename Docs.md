@@ -96,7 +96,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
