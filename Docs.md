@@ -262,11 +262,11 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "name" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint \"uk_lqaytvswxwacb7s84gcw7tk7l\"\n  Detail: Key (name)=(ROLE_NEW) already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br />  OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name can be only uppercase and contain _ symbol" } <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
