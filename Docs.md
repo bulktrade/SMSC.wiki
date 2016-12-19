@@ -394,11 +394,11 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  204 NO CONTENT</td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
