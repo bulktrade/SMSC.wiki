@@ -270,7 +270,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{"name" : "NEW_ROLE" }'   http://localhost:8080/rest/repository/roles</code></td>
     </tr>
   </tbody>
 </table>
@@ -303,7 +303,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{"name" : "NEW_ROLE" }'   http://localhost:8080/rest/repository/roles/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -336,7 +336,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl http://localhost:8080/rest/repository/roles/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -369,7 +369,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl http://localhost:8080/rest/repository/roles</code></td>
     </tr>
   </tbody>
 </table>
@@ -402,7 +402,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X DELETE http://localhost:8080/rest/repository/roles/1</code></td>
     </tr>
   </tbody>
 </table>
