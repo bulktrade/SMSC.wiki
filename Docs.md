@@ -195,7 +195,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"users": [ { ""username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }, ... ] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"users": [ { "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
