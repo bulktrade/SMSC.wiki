@@ -266,7 +266,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name can be only uppercase and contain _ symbol" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name cannot be empty" }</code></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name can be only uppercase and contain _ symbol" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -299,7 +299,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name can be only uppercase and contain _ symbol" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name cannot be empty" }</code></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name can be only uppercase and contain _ symbol" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Role name cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -432,7 +432,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Permission name can be only uppercase and contain _ symbol" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Permission name cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -465,7 +465,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Permission name can be only uppercase and contain _ symbol" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Permission name cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -498,7 +498,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -531,7 +531,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -564,7 +564,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -596,9 +596,9 @@
       <td><strong>Success Response</strong></td>
       <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
     </tr>
-    <tr>
+    <tr>customer
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (customer_id)=[double] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "customerId" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "companyName" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "street" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "street2" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "postcode" parameter cannot be empty" } <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "country" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "city" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -631,7 +631,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (customer_id)=[double] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "customerId" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "companyName" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "street" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "street2" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "postcode" parameter cannot be empty" } <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "country" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer "city" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -664,7 +664,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -697,7 +697,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -730,7 +730,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -764,7 +764,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email_address)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "firstname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "surname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "phone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "mobilePhone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "fax" parameter cannot be empty" } <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -797,7 +797,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email_address)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "firstname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "surname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "phone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "mobilePhone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "fax" parameter cannot be empty" } <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -830,7 +830,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -863,7 +863,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -896,7 +896,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -930,7 +930,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (class_name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud class meta data "className" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud class meta data "titleColumns" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud class meta data "editable" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -963,7 +963,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (class_name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud class meta data "className" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud class meta data "titleColumns" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud class meta data "editable" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -996,7 +996,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1029,7 +1029,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1062,7 +1062,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1096,7 +1096,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "property" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "editable" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "visible" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "order" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1129,7 +1129,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "property" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "editable" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "visible" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "order" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1162,7 +1162,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1195,7 +1195,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1228,7 +1228,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1262,7 +1262,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "property" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "editable" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "visible" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "order" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1295,7 +1295,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "property" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "editable" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "visible" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Crud property meta data "order" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1328,7 +1328,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1361,7 +1361,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1394,7 +1394,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1428,7 +1428,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "fromProperty" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "toProperty" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "combineOperator" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "operator" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1461,7 +1461,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "fromProperty" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "toProperty" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "combineOperator" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Meta data property binding parameter "operator" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1494,7 +1494,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1527,7 +1527,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1560,7 +1560,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1594,7 +1594,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard "name" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard "icon" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard "user" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1627,7 +1627,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard "name" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard "icon" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard "user" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1660,7 +1660,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1693,7 +1693,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1726,7 +1726,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1760,7 +1760,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "order" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "name" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "description" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "width" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "height" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "dashboardBoxType" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "dashboard" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1793,7 +1793,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "order" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "name" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "description" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "width" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "height" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "dashboardBoxType" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box "dashboard" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1826,7 +1826,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1859,7 +1859,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1892,7 +1892,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1928,7 +1928,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box type "name" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box type "type" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box type "kind" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1963,7 +1963,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (name)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box type "name" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box type "type" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Dashboard box type "kind" parameter cannot be empty" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -1997,7 +1997,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -2031,7 +2031,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -2064,7 +2064,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
