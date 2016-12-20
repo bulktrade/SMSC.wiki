@@ -100,11 +100,11 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (username)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User username cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User password cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User firstname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User surname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email has invalid format" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users</code></td>
     </tr>
   </tbody>
 </table>
@@ -129,15 +129,15 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (username)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User username cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User password cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User firstname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User surname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email has invalid format" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -162,15 +162,15 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl http://localhost:8080/rest/repository/users/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -195,15 +195,15 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"users": [ { ""username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl http://localhost:8080/rest/repository/users/search/findAll</code></td>
     </tr>
   </tbody>
 </table>
@@ -228,15 +228,15 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  204 NO CONTENT</td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X DELETE http://localhost:8080/rest/repository/users/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -369,7 +369,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl http://localhost:8080/rest/repository/roles</code></td>
+      <td><code>curl http://localhost:8080/rest/repository/roles/search/findAll</code></td>
     </tr>
   </tbody>
 </table>
@@ -535,7 +535,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/permissions</td>
+      <td>curl http://localhost:8080/rest/repository/permissions/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -701,7 +701,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/customers</td>
+      <td>curl http://localhost:8080/rest/repository/customers/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -867,7 +867,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/customer-contacts</td>
+      <td>curl http://localhost:8080/rest/repository/customer-contacts/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -1033,7 +1033,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/crud-class-meta-data</td>
+      <td>curl http://localhost:8080/rest/repository/crud-class-meta-data/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -1199,7 +1199,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/crud-meta-form-data</td>
+      <td>curl http://localhost:8080/rest/repository/crud-meta-form-data/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -1365,7 +1365,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/crud-meta-grid-data</td>
+      <td>curl http://localhost:8080/rest/repository/crud-meta-grid-data/search/findAll/</td>
     </tr>
   </tbody>
 </table>
@@ -1531,7 +1531,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/meta-data-property-binding-parameters</td>
+      <td>curl http://localhost:8080/rest/repository/meta-data-property-binding-parameters/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -1697,7 +1697,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/dashboards</td>
+      <td>curl http://localhost:8080/rest/repository/dashboards/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -1863,7 +1863,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/dashboard-boxes</td>
+      <td>curl http://localhost:8080/rest/repository/dashboard-boxes/search/findAll</td>
     </tr>
   </tbody>
 </table>
@@ -2035,7 +2035,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl http://localhost:8080/rest/repository/dashboard-box-types</td>
+      <td>curl http://localhost:8080/rest/repository/dashboard-box-types/search/findAll</td>
     </tr>
   </tbody>
 </table>
