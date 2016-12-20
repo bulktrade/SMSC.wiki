@@ -590,7 +590,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string] }</code> <br /> <strong>Optional:</strong> <code>"vatid" : [double]</code></td>
+      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string] }</code> <br /> <strong>Optional:</strong> <code>"vatid" : [double], "parentCustomer" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -623,7 +623,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
+      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string]}</code> <br /> <strong>Optional:</strong> <code>"vatid" : [double], "parentCustomer" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -756,7 +756,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [email], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
+      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [email], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code> <br /> <strong>Optional:</strong> <code>"customer" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -764,7 +764,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email_address)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "firstname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "surname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "phone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "mobilePhone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "fax" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "type" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "salutation" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Salutation from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Type from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email_address)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "firstname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "surname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "phone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "mobilePhone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "fax" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" has invalid format" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "type" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "salutation" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Salutation from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Type from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -789,7 +789,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
+      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code> <br /> <strong>Optional:</strong> <code>"customer" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -797,7 +797,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email_address)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "firstname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "surname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "phone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "mobilePhone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "fax" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "type" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "salutation" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Salutation from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Type from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code></td>
+      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email_address)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "firstname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "surname" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "phone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "mobilePhone" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "fax" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "emailAddress" has invalid format" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "type" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Customer contact "salutation" parameter cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Salutation from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "Can not deserialize value of type io.smsc.model.customer.Type from String [string]: value not one of declared Enum instance names: [PRIMARY, CEO, TECHNICAL]" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -922,7 +922,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "className" : [string], "titleColumns" : [string], "editable" : [boolean], "query" : [string] }</code></td>
+      <td><strong>Required:</strong> <code>{ "className" : [string], "titleColumns" : [string], "editable" : [boolean] }</code> <br /> <strong>Optional:</strong> <code>"query" : [string]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -955,7 +955,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "className" : [string], "titleColumns" : [string], "editable" : [boolean], "query" : [string] }</code></td>
+      <td><strong>Required:</strong> <code>{ "className" : [string], "titleColumns" : [string], "editable" : [boolean] }</code> <br /> <strong>Optional:</strong> <code>"query" : [string]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1088,7 +1088,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean]  }</code> <br /> <strong>Optional:</strong> <code>"fieldLayoutGridPosition" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1121,7 +1121,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean] }</code> <br /> <strong>Optional:</strong> <code>"fieldLayoutGridPosition" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1254,7 +1254,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean]}</code> <br /> <strong>Optional:</strong> <code>"columnWidth" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1287,7 +1287,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean] }</code> <br /> <strong>Optional:</strong> <code>"columnWidth" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1420,7 +1420,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "fromProperty" : [string], "toProperty" : [string], "combineOperator" : [AND,OR,NOT], "operator" :  [EQUALS,MORE,LESS,MORE_OR_EQUALS,LESS_OR_EQUALS,MORE_OR_LESS,LIKE,BETWEEN,IS,INSTANCE_OF,MATCHES] }</code></td>
+      <td><strong>Required:</strong> <code>{ "fromProperty" : [string], "toProperty" : [string], "combineOperator" : [AND,OR,NOT], "operator" :  [EQUALS,MORE,LESS,MORE_OR_EQUALS,LESS_OR_EQUALS,MORE_OR_LESS,LIKE,BETWEEN,IS,INSTANCE_OF,MATCHES] }</code> <br /> <strong>Optional:</strong> <code>"crudMetaFormData" : [URI], "crudMetaGridData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1453,7 +1453,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "fromProperty" : [string], "toProperty" : [string], "combineOperator" : [AND,OR,NOT], "operator" :  [EQUALS,MORE,LESS,MORE_OR_EQUALS,LESS_OR_EQUALS,MORE_OR_LESS,LIKE,BETWEEN,IS,INSTANCE_OF,MATCHES] }</code></td>
+      <td><strong>Required:</strong> <code>{ "fromProperty" : [string], "toProperty" : [string], "combineOperator" : [AND,OR,NOT], "operator" :  [EQUALS,MORE,LESS,MORE_OR_EQUALS,LESS_OR_EQUALS,MORE_OR_LESS,LIKE,BETWEEN,IS,INSTANCE_OF,MATCHES] }</code> <br /> <strong>Optional:</strong> <code>"crudMetaFormData" : [URI], "crudMetaGridData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
