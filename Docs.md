@@ -590,7 +590,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
+      <td><strong>Required:</strong> <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string] }</code> <br /> <strong>Optional:</strong> <code>"vatid" : [double]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
