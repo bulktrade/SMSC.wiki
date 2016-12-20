@@ -1752,7 +1752,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100], "dashboard" : "URI", "dashboardBoxType" : "URI" }</code></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100], "dashboard" : [URI], "dashboardBoxType" : [URI] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
@@ -1785,7 +1785,7 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100] }</code></td>
+      <td><strong>Required:</strong> <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100], "dashboard" : [URI], "dashboardBoxType" : [URI] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
