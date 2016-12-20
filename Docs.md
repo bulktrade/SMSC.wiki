@@ -270,7 +270,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X POST -H "Content-Type: application/json" -d '{"name" : "NEW_ROLE" }'   http://localhost:8080/rest/repository/roles</code></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{"name" : "NEW_ROLE" }' http://localhost:8080/rest/repository/roles</code></td>
     </tr>
   </tbody>
 </table>
@@ -303,7 +303,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{"name" : "NEW_ROLE" }'   http://localhost:8080/rest/repository/roles/1</code></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{"name" : "NEW_ROLE" }' http://localhost:8080/rest/repository/roles/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -436,7 +436,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{"name" : "NEW_PERMISSION" }' http://localhost:8080/rest/repository/permissions</code></td>
     </tr>
   </tbody>
 </table>
@@ -469,7 +469,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{"name" : "NEW_PERMISSION" }' http://localhost:8080/rest/repository/permissions/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -502,7 +502,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/permissions/1</td>
     </tr>
   </tbody>
 </table>
@@ -535,7 +535,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/permissions</td>
     </tr>
   </tbody>
 </table>
@@ -568,7 +568,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/permissions/1</td>
     </tr>
   </tbody>
 </table>
@@ -602,7 +602,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "customerId" : 2.0, "companyName" : "newCompany", "street" : "newStreet", "street2" : "newStreet2", "postcode" : "79005", "country" : "Ukraine", "city" : "Lviv", "vatid" : 999.0 }' http://localhost:8080/rest/repository/customers</code></td>
     </tr>
   </tbody>
 </table>
@@ -635,7 +635,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "customerId" : 2.0, "companyName" : "newCompany", "street" : "newStreet", "street2" : "newStreet2", "postcode" : "79005", "country" : "Ukraine", "city" : "Lviv", "vatid" : 999.0 }' http://localhost:8080/rest/repository/customers/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -668,7 +668,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/customers/1</td>
     </tr>
   </tbody>
 </table>
@@ -701,7 +701,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/customers</td>
     </tr>
   </tbody>
 </table>
@@ -734,7 +734,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/customers/1</td>
     </tr>
   </tbody>
 </table>
@@ -756,11 +756,11 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [email] }</code></td>
+      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [email], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [email] }</code></td>
+      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [email], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -768,7 +768,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "firstname" : "newName", "surname" : "newSurname", "phone" : "0322222222", "mobilePhone" : "0632222222", "fax" : "new_fake_fax", "emailAddress" : "fake@gmail.com", "type" : "CEO", "salutation" : "TECHNICAL" }' http://localhost:8080/rest/repository/customer-contacts</code></td>
     </tr>
   </tbody>
 </table>
@@ -789,11 +789,11 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string] }</code></td>
+      <td><strong>Required:</strong> <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -801,7 +801,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "firstname" : "newName", "surname" : "newSurname", "phone" : "0322222222", "mobilePhone" : "0632222222", "fax" : "new_fake_fax", "emailAddress" : "fake@gmail.com", "type" : "CEO", "salutation" : "TECHNICAL" }' http://localhost:8080/rest/repository/customer-contacts/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -826,7 +826,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -834,7 +834,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/customer-contacts/1</td>
     </tr>
   </tbody>
 </table>
@@ -859,7 +859,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"customer-contacts": [ { "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string] }, ... ] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"customer-contacts": [ { "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -867,7 +867,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/customer-contacts</td>
     </tr>
   </tbody>
 </table>
@@ -900,7 +900,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/customer-contacts/1</td>
     </tr>
   </tbody>
 </table>
@@ -934,7 +934,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "className" : "CrudMetaDefaultData", "titleColumns" : "columnHeight", "editable" : true, "query" : "new_query" }' http://localhost:8080/rest/repository/crud-class-meta-data</code></td>
     </tr>
   </tbody>
 </table>
@@ -967,7 +967,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "className" : "CrudMetaDefaultData", "titleColumns" : "columnHeight", "editable" : true, "query" : "new_query" }' http://localhost:8080/rest/repository/crud-class-meta-data/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -1000,7 +1000,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/crud-class-meta-data/1</td>
     </tr>
   </tbody>
 </table>
@@ -1033,7 +1033,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/crud-class-meta-data</td>
     </tr>
   </tbody>
 </table>
@@ -1066,7 +1066,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/crud-class-meta-data/1</td>
     </tr>
   </tbody>
 </table>
@@ -1100,7 +1100,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "property" : "defaultProperty", "editable" : true, "visible" : true, "decorator" : "newDecorator", "order" : 10.0, "fieldLayoutGridPosition" : "newFieldLayoutGridPosition" }' http://localhost:8080/rest/repository/crud-meta-form-data</code></td>
     </tr>
   </tbody>
 </table>
@@ -1133,7 +1133,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "property" : "defaultProperty", "editable" : true, "visible" : true, "decorator" : "newDecorator", "order" : 10.0, "fieldLayoutGridPosition" : "newFieldLayoutGridPosition" }' http://localhost:8080/rest/repository/crud-meta-form-data/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -1166,7 +1166,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/crud-meta-form-data/1</td>
     </tr>
   </tbody>
 </table>
@@ -1199,7 +1199,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/crud-meta-form-data</td>
     </tr>
   </tbody>
 </table>
@@ -1232,7 +1232,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/crud-meta-form-data/1</td>
     </tr>
   </tbody>
 </table>
@@ -1266,7 +1266,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "property" : "defaultProperty", "editable" : true, "visible" : true, "decorator" : "newDecorator", "order" : 10.0, "columnWidth" : "newColumnWidth" }' http://localhost:8080/rest/repository/crud-meta-grid-data</code></td>
     </tr>
   </tbody>
 </table>
@@ -1299,7 +1299,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "property" : "defaultProperty", "editable" : true, "visible" : true, "decorator" : "newDecorator", "order" : 10.0, "columnWidth" : "newColumnWidth" }' http://localhost:8080/rest/repository/crud-meta-grid-data/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -1332,7 +1332,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/crud-meta-grid-data/1</td>
     </tr>
   </tbody>
 </table>
@@ -1365,7 +1365,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/crud-meta-grid-data</td>
     </tr>
   </tbody>
 </table>
@@ -1398,7 +1398,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/crud-meta-grid-data/1</td>
     </tr>
   </tbody>
 </table>
@@ -1432,7 +1432,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "fromProperty" : "from_new_property", "toProperty" : "toNewProperty", "combineOperator" : "AND", "operator" :  "EQUALS" }' http://localhost:8080/rest/repository/meta-data-property-binding-parameters</code></td>
     </tr>
   </tbody>
 </table>
@@ -1465,7 +1465,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "fromProperty" : "from_new_property", "toProperty" : "toNewProperty", "combineOperator" : "AND", "operator" :  "EQUALS" }' http://localhost:8080/rest/repository/meta-data-property-binding-parameters/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -1498,7 +1498,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/meta-data-property-binding-parameters/1</td>
     </tr>
   </tbody>
 </table>
@@ -1531,7 +1531,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/meta-data-property-binding-parameters</td>
     </tr>
   </tbody>
 </table>
@@ -1564,7 +1564,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/meta-data-property-binding-parameters/1</td>
     </tr>
   </tbody>
 </table>
@@ -1598,7 +1598,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "name" : "default_admin", "icon" : "admin", "user" : "/rest/repository/users/1" }' http://localhost:8080/rest/repository/dashboards</code></td>
     </tr>
   </tbody>
 </table>
@@ -1631,7 +1631,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "name" : "default_admin", "icon" : "admin", "user" : "/rest/repository/users/1" }' http://localhost:8080/rest/repository/dashboards/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -1664,7 +1664,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/dashboards/1</td>
     </tr>
   </tbody>
 </table>
@@ -1697,7 +1697,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/dashboards</td>
     </tr>
   </tbody>
 </table>
@@ -1730,7 +1730,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/dashboards/1</td>
     </tr>
   </tbody>
 </table>
@@ -1764,7 +1764,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "name" : "new dashboardBox", "description" : "new dashboardBox desc", "order" : 50, "width" : "WIDTH_25", "height" : "HEIGHT_25", "dashboard" : "/rest/repository/dashboards/1", "dashboardBoxType" : "/rest/repository/dashboard-box-types/2" }' http://localhost:8080/rest/repository/dashboard-boxes</code></td>
     </tr>
   </tbody>
 </table>
@@ -1797,7 +1797,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "name" : "new dashboardBox", "description" : "new dashboardBox desc", "order" : 50, "width" : "WIDTH_25", "height" : "HEIGHT_25", "dashboard" : "/rest/repository/dashboards/1", "dashboardBoxType" : "/rest/repository/dashboard-box-types/2" }' http://localhost:8080/rest/repository/dashboard-boxes/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -1830,7 +1830,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/dashboard-boxes/1</td>
     </tr>
   </tbody>
 </table>
@@ -1863,7 +1863,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/dashboard-boxes</td>
     </tr>
   </tbody>
 </table>
@@ -1896,7 +1896,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/dashboard-boxes/1</td>
     </tr>
   </tbody>
 </table>
@@ -1932,7 +1932,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "name" : "new dashboard box type", "type" : "CHART", "kind" : "BAR_CHART" }' http://localhost:8080/rest/repository/dashboard-box-types</code></td>
     </tr>
   </tbody>
 </table>
@@ -1967,7 +1967,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "name" : "new dashboard box type", "type" : "CHART", "kind" : "BAR_CHART" }' http://localhost:8080/rest/repository/dashboard-box-types/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -2001,7 +2001,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/dashboard-box-types/1</td>
     </tr>
   </tbody>
 </table>
@@ -2035,7 +2035,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl http://localhost:8080/rest/repository/dashboard-box-types</td>
     </tr>
   </tbody>
 </table>
@@ -2068,7 +2068,7 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td></td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/dashboard-box-types/1</td>
     </tr>
   </tbody>
 </table>
