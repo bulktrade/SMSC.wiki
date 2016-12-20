@@ -1756,7 +1756,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100], "dashboard" : "URI", "dashboardBoxType" : "URI"  }</code></td>
+      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "name" : [string], "description" : [string], "order" : [integer], "width" : [WIDTH_25,WIDTH_50,WIDTH_75,WIDTH_100], "height" : [HEIGHT_25,HEIGHT_50,HEIGHT_75,HEIGHT_100]" }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
