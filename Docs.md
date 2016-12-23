@@ -80,7 +80,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users</code></td>
+      <td><code>/rest/repository/users/create</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -92,19 +92,19 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
+      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email]}</code> <br /> <strong>Optional:</strong> <code>"active" : [boolean], "blocked" : [boolean]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
+      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], created : [timestamp], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (username)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User username cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User password cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User firstname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User surname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email has invalid format" }</code></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this username or email already exists" }</code> <br /> OR <br />  <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User username cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User password cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User firstname cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User surname cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users</code></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users/create</code></td>
     </tr>
   </tbody>
 </table>
@@ -113,7 +113,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/:id</code></td>
+      <td><code>/rest/repository/users/update/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -125,19 +125,19 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
+      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], created : [timestamp], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (username)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": "ERROR: duplicate key value violates unique constraint. Detail: Key (email)=[string] already exists." }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User username cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User password cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User firstname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User surname cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email cannot be empty" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : "User email has invalid format" }</code></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this username already exists" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this email already exists" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User username cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User password cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User firstname cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User surname cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users/1</code></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users/update/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -146,7 +146,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/:id</code></td>
+      <td><code>/rest/repository/users/findOne/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -162,15 +162,15 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl http://localhost:8080/rest/repository/users/1</code></td>
+      <td><code>curl http://localhost:8080/rest/repository/users/findOne/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -179,7 +179,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/search/findAll</code></td>
+      <td><code>/rest/repository/users/findAll</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -195,7 +195,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"users": [ { "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean] }, ... ] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>[{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] },...]</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -203,7 +203,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl http://localhost:8080/rest/repository/users/search/findAll</code></td>
+      <td><code>curl http://localhost:8080/rest/repository/users/findAll</code></td>
     </tr>
   </tbody>
 </table>
@@ -212,7 +212,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/:id</code></td>
+      <td><code>/rest/repository/users/delete/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -232,11 +232,11 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X DELETE http://localhost:8080/rest/repository/users/1</code></td>
+      <td><code>curl -X DELETE http://localhost:8080/rest/repository/users/delete/1</code></td>
     </tr>
   </tbody>
 </table>
