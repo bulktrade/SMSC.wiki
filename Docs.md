@@ -100,7 +100,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this username or email already exists" }</code> <br /> OR <br />  <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User username cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User password cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User firstname cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User surname cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this username or email already exists" }</code> <br /> OR <br />  <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User username cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User password cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User firstname cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User surname cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email has invalid format"}] " }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -133,7 +133,7 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this username already exists" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this email already exists" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User username cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User password cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User firstname cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User surname cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code> <br /> OR <br /> <strong>Code:</strong>  404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this username already exists" }</code> <br /> OR <br /> <strong>Code:</strong>  409 CONFLICT <br /> <strong>Content:</strong>  <code>{ "message": ""User with this email already exists" }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User username cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User password cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "errors" : [{"defaultMessage": "User firstname cannot be empty"}] }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User surname cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email cannot be empty"}] " }</code> <br /> OR <br /> <strong>Code:</strong>  400 BAD REQUEST <br /> <strong>Content:</strong>  <code>{ "message" : " "errors" : [{"defaultMessage": "User email has invalid format"}] " }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
@@ -237,6 +237,72 @@
     <tr>
       <td><strong>Sample Call</strong></td>
       <td><code>curl -X DELETE http://localhost:8080/rest/repository/users/delete/1</code></td>
+    </tr>
+  </tbody>
+</table>
+#### Add role to user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/users/addRole</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>userId=[long],roleId=[long]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] or role with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X GET http://localhost:8080/rest/repository/users/addRole?userId=1&roleId=2
+    </tr>
+  </tbody>
+</table>
+#### Remove role from user
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/users/removeRole</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>userId=[long],roleId=[long]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] or role with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X GET http://localhost:8080/rest/repository/users/removeRole?userId=1&roleId=2
     </tr>
   </tbody>
 </table>
@@ -403,6 +469,72 @@
     <tr>
       <td><strong>Sample Call</strong></td>
       <td><code>curl -X DELETE http://localhost:8080/rest/repository/roles/1</code></td>
+    </tr>
+  </tbody>
+</table>
+#### Add permission to role
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/roles/addPermission</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>roleId=[long],permissionId=[long]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "name" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "Role with id = [long] or permission with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X GET http://localhost:8080/rest/repository/users/addPermission?roleId=1&permissionId=2
+    </tr>
+  </tbody>
+</table>
+#### Remove permission from role
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/roles/removePermission</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>roleId=[long],permissionId=[long]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "name" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "Role with id = [long] or permission with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X GET http://localhost:8080/rest/repository/users/removePermission?roleId=1&permissionId=2
     </tr>
   </tbody>
 </table>
@@ -710,7 +842,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/customers/:id</code></td>
+      <td><code>/rest/repository/customers/delete/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -730,11 +862,77 @@
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "Customer with id = [long] was not found" } <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl -X DELETE http://localhost:8080/rest/repository/customers/1</td>
+      <td>curl -X DELETE http://localhost:8080/rest/repository/customers/delete/1</td>
+    </tr>
+  </tbody>
+</table>
+#### Add user to customer
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/customers/addUser</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>customerId=[long],userId=[long]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id" : [long], "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "Customer with id = [long] or user with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X GET http://localhost:8080/rest/repository/users/addUser?customerId=1&userId=2
+    </tr>
+  </tbody>
+</table>
+#### Remove user from customer
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/customers/removeUser</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>customerId=[long],userId=[long]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id" : [long], "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "Customer with id = [long] or user with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -X GET http://localhost:8080/rest/repository/users/removeUser?customerId=1&userId=2
     </tr>
   </tbody>
 </table>
