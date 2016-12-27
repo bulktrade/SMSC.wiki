@@ -2273,4 +2273,3 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }, ... ] }</code></td>
 
 ### Notes
 #### Each request should contain header with valid and not expired Access token. Header name is "X-Authorization" by default and can be changed using System properties (property name - jwt.header).
-#### [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files 8](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html) these jars should be copied on the path <code>/jdk/jre/lib/security</code>
