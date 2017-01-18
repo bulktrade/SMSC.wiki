@@ -804,6 +804,39 @@
     </tr>
   </tbody>
 </table>
+#### Find one customer by customerId
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/customers/search/findByCustomerId</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>customerId=[double]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td>curl http://localhost:8080/rest/repository/customers/search/findByCustomerId?customerId=10.0</td>
+    </tr>
+  </tbody>
+</table>
 #### Find all customers
 <table>
   <tbody>
