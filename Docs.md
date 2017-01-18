@@ -406,6 +406,39 @@
     </tr>
   </tbody>
 </table>
+#### Find one role by name
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/roles/search/findByName</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>name=[string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "name" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl http://localhost:8080/rest/repository/roles/search/findByName?name=someName</code></td>
+    </tr>
+  </tbody>
+</table>
 #### Find all roles
 <table>
   <tbody>
@@ -635,6 +668,39 @@
     <tr>
       <td><strong>Sample Call</strong></td>
       <td>curl http://localhost:8080/rest/repository/permissions/1</td>
+    </tr>
+  </tbody>
+</table>
+#### Find one permission by name
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/permissions/search/findByName</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>name=[string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "name" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td>curl http://localhost:8080/rest/repository/permissions/search/findByName?name=someName</td>
     </tr>
   </tbody>
 </table>
@@ -1069,6 +1135,39 @@
     </tr>
   </tbody>
 </table>
+#### Find one customerContact by email address
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/customer-contacts/search/findByEmailAddress</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>emailAddress=[string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "firstname" : [string], "surname" : [string], "phone" : [string], "mobilePhone" : [string], "fax" : [string], "emailAddress" : [string], "type" : [CEO,TECHNICAL,PRIMARY], "salutation" : [CEO,TECHNICAL,PRIMARY] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td>curl http://localhost:8080/rest/repository/customer-contacts/search/findByEmailAddress?emailAddress=email@gmail.com</td>
+    </tr>
+  </tbody>
+</table>
 #### Find all customerContacts
 <table>
   <tbody>
@@ -1232,6 +1331,39 @@
     <tr>
       <td><strong>Sample Call</strong></td>
       <td>curl http://localhost:8080/rest/repository/crud-class-meta-data/1</td>
+    </tr>
+  </tbody>
+</table>
+#### Find one crudClassMetaData by className
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/crud-class-meta-data/search/findByClassName</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>className=[string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "className" : [string], "titleColumns" : [string], "editable" : [boolean], "query" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td>curl http://localhost:8080/rest/repository/crud-class-meta-data/search/findByClassName?className=someClassName</td>
     </tr>
   </tbody>
 </table>
@@ -1899,6 +2031,39 @@
     </tr>
   </tbody>
 </table>
+#### Find one dashboard by name
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>/rest/repository/dashboards/search/findByName</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>name=[string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "name" : [string], "icon" : [string], "user" : [URI] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td>curl http://localhost:8080/rest/repository/dashboards/search/findByName?name=someName</td>
+    </tr>
+  </tbody>
+</table>
 #### Find all dashboards
 <table>
   <tbody>
@@ -2233,6 +2398,40 @@ PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
     <tr>
       <td><strong>Sample Call</strong></td>
       <td>curl http://localhost:8080/rest/repository/dashboard-box-types/1</td>
+    </tr>
+  </tbody>
+</table>
+#### Find one dashboardBoxType by name
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/rest/repository/dashboard-box-types/search/findByName</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required:</strong><code><code>name=[string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td>strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "name" : [string], "type" : [STATUS,CHART], "kind" : [PIE_CHART,SERIAL_CHART,LINE_CHART,BAR_CHART,BUBBLE_CHART,FEEDBACK_STATUS,
+PROFIT_STATUS,ORDERS_STATUS,USERS_STATUS] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong> 404 NOT FOUND <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td>curl http://localhost:8080/rest/repository/dashboard-box-types/search/findByName?name=someName</td>
     </tr>
   </tbody>
 </table>
