@@ -1286,11 +1286,11 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean]  }</code> <br /> <strong>Optional:</strong> <code>"fieldLayoutGridPosition" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [double]  }</code> <br /> <strong>Optional:</strong> <code>"fieldLayoutGridPosition" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }</code></td>
+      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "fieldLayoutGridPosition" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -1319,11 +1319,11 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean] }</code> <br /> <strong>Optional:</strong> <code>"fieldLayoutGridPosition" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [double] }</code> <br /> <strong>Optional:</strong> <code>"fieldLayoutGridPosition" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "fieldLayoutGridPosition" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -1356,7 +1356,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "fieldLayoutGridPosition" : [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -1389,7 +1389,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"crud-meta-form-data": [ { "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "fieldLayoutGridPosition" : [string] }, ... ] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"crud-meta-form-data": [ { "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "fieldLayoutGridPosition" : [string] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -1452,11 +1452,11 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean]}</code> <br /> <strong>Optional:</strong> <code>"columnWidth" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [double]}</code> <br /> <strong>Optional:</strong> <code>"columnWidth" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }</code></td>
+      <td><strong>Code:</strong>  201 CREATED <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "columnWidth" : [double] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -1485,11 +1485,11 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [boolean] }</code> <br /> <strong>Optional:</strong> <code>"columnWidth" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
+      <td><strong>Required:</strong> <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "order" : [double] }</code> <br /> <strong>Optional:</strong> <code>"columnWidth" : [string], "decorator" : [string], "crudClassMetaData" : [URI]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "columnWidth" : [double] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -1522,7 +1522,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "columnWidth" : [double] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -1555,7 +1555,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"crud-meta-grid-data": [ { "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [boolean], "columnWidth" : [double] }, ... ] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "_embedded": {"crud-meta-grid-data": [ { "property" : [string], "editable" : [boolean], "visible" : [boolean], "decorator" : [string], "order" : [double], "columnWidth" : [double] }, ... ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
