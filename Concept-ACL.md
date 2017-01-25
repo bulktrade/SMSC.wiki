@@ -1,5 +1,5 @@
 ## ACL model consists of 4 entities:
-### AclClass - stores the fully qualified name of domain objects. It is made up of the package name and class name of the object.
+### 1. AclClass - stores the fully qualified name of domain objects. It is made up of the package name and class name of the object.
 1. `String className` - the fully qualified name of the domain object.  
 
 ### AclSid - stores the name of the users which can be a principal (like usernames john, james, mark) or an authority (like roles ROLE_ADMIN, ROLE USER, ROLE_ANYONE).
