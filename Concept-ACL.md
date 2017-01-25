@@ -21,3 +21,13 @@
 * `Boolean auditFailure` - a flag to indicate whether to audit a failed permission.
 * `AclObjectIdentity aclObjectIdentity` - refers to the id field in the acl_object_identity table.
 * `AclSid sid` - refers to the id field in the acl_sid table.
+
+## Main theses:
+1. Every User has unique username, which is used as SID property in ACL_SID table. One user must comply with one AclSid object. When new User is created, new row in ACL_SID table is created.
+2. Every User has collection of Roles (GrantedAuthorities), which are using for providing access to resources.
+3. Every Role object must comply with one AclSid object. When new Role is created, new row in ACL_SID table is created.
+4. Every Domain class must comply with one AclClass object. When new Domain class is created, new row in ACL_CLASS is created.
+5. Every object of domain class must comply with one AclObjectIdentity object. When new Domain class object is created, new row in ACL_OBJECT_IDENTITY table is created.
+6. ACL_ENTRY table stores the actual permissions assigned for each user and domain object. One row is required per ACE; may require multiple rows for a single domain object. When User is granted with some permissions in relation to concrete Domain class object, new row in ACL_ENTRY table is created or existing is updated.
+7. Username cannot start with 'ROLE' ignore case.
+8. All actions related to ACL model are provided by custom logic.
