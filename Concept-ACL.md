@@ -1,6 +1,6 @@
 ## ACL consists of 4 tables:
 ### ACL_CLASS - stores the fully qualified name of domain objects. It is made up of the package name and class name of the object.
-1. String className - the fully qualified name of the domain object.  
+1. `String className` - the fully qualified name of the domain object.  
 
 ### ACL_SID - stores the name of the users which can be a principal (like usernames john, james, mark) or an authority (like roles ROLE_ADMIN, ROLE USER, ROLE_ANYONE).
 1. Boolean principal - a flag to indicate if the sid field is a username or a role.
