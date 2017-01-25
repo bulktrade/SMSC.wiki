@@ -1,4 +1,3 @@
-# Concept ACL
 ## ACL consists of 4 tables:
 ### ACL_CLASS - stores the fully qualified name of domain objects. It is made up of the package name and class name of the object.
 1. String className - the fully qualified name of the domain object.
