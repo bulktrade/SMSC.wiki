@@ -3,8 +3,8 @@
 * `String className` - the fully qualified name of the domain object.  
 
 ### 2. AclSid - stores the name of the users which can be a principal (like usernames john, james, mark) or an authority (like roles ROLE_ADMIN, ROLE USER, ROLE_ANYONE).
-1. `Boolean principal` - a flag to indicate if the sid field is a username or a role.
-2. `String sid` - the actual username (ie. john) or role (ie. ROLE_ADMIN).  
+* `Boolean principal` - a flag to indicate if the sid field is a username or a role.
+* `String sid` - the actual username (ie. john) or role (ie. ROLE_ADMIN).  
 
 ### 3. AclObjectIdentity - stores the actual identities of the domain objects. The identities are referenced via a unique id which is retrieved from other model tables.
 1. `Long objectIdIdentity` - refers to the primary id of the domain object. The id is assigned from another model tables. Every domain object in the application needs to have a unique id.
