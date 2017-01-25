@@ -1,21 +1,21 @@
 # Concept ACL
 ## ACL consists of 4 tables:
-1. ACL_CLASS - stores the fully qualified name of domain objects. It is made up of the package name and class name of the object.
-* String className - the fully qualified name of the domain object.
-2. ACL_SID - stores the name of the users which can be a principal (like usernames john, james, mark) or an authority (like roles ROLE_ADMIN, ROLE USER, ROLE_ANYONE).
-* Boolean principal - a flag to indicate if the sid field is a username or a role.
-* String sid - the actual username (ie. john) or role (ie. ROLE_ADMIN).
-3. ACL_OBJECT_IDENTITY - stores the actual identities of the domain objects. The identities are referenced via a unique id which is retrieved from other model tables.
-* Long objectIdIdentity - refers to the primary id of the domain object. The id is assigned from another model tables. Every domain object in the application needs to have a unique id.
-* AclObjectIdentity parentObject - refers to the id of the parent object if existing.
-* AclSid ownerSid - refers to the id field in the acl_sid. This is a reference to the username or role.
-* AclClass objectIdClass - refers to the id field in the acl_class. This is a reference to the fully qualified name of the class.
-* Boolean entriesInheriting - a flag to indicate whether the object has inherited entries.
-4. ACL_ENTRY - stores the actual permissions assigned for each user and domain object.
-* Integer aceOrder - refers to the ordering of the access control entries.
-* Integer mask - A bitwise mask to indicate the permissions. A value of 1 is equivalent to READ permission, 2 for WRITE, and so forth.
-* Boolean granting - a flag to indicate whether the mask should be interpreted as granting access or deny access.
-* Boolean auditSuccess - a flag to indicate whether to audit a successful permission.
-* Boolean auditFailure - a flag to indicate whether to audit a failed permission.
-* AclObjectIdentity aclObjectIdentity - refers to the id field in the acl_object_identity table.
-* AclSid sid - refers to the id field in the acl_sid table.
+### ACL_CLASS - stores the fully qualified name of domain objects. It is made up of the package name and class name of the object.
+1. String className - the fully qualified name of the domain object.
+### ACL_SID - stores the name of the users which can be a principal (like usernames john, james, mark) or an authority (like roles ROLE_ADMIN, ROLE USER, ROLE_ANYONE).
+1. Boolean principal - a flag to indicate if the sid field is a username or a role.
+2. String sid - the actual username (ie. john) or role (ie. ROLE_ADMIN).
+### ACL_OBJECT_IDENTITY - stores the actual identities of the domain objects. The identities are referenced via a unique id which is retrieved from other model tables.
+1. Long objectIdIdentity - refers to the primary id of the domain object. The id is assigned from another model tables. Every domain object in the application needs to have a unique id.
+2. AclObjectIdentity parentObject - refers to the id of the parent object if existing.
+3. AclSid ownerSid - refers to the id field in the acl_sid. This is a reference to the username or role.
+4. AclClass objectIdClass - refers to the id field in the acl_class. This is a reference to the fully qualified name of the class.
+5. Boolean entriesInheriting - a flag to indicate whether the object has inherited entries.
+### ACL_ENTRY - stores the actual permissions assigned for each user and domain object.
+1. Integer aceOrder - refers to the ordering of the access control entries.
+2. Integer mask - A bitwise mask to indicate the permissions. A value of 1 is equivalent to READ permission, 2 for WRITE, and so forth.
+3. Boolean granting - a flag to indicate whether the mask should be interpreted as granting access or deny access.
+4. Boolean auditSuccess - a flag to indicate whether to audit a successful permission.
+5. Boolean auditFailure - a flag to indicate whether to audit a failed permission.
+6. AclObjectIdentity aclObjectIdentity - refers to the id field in the acl_object_identity table.
+7. AclSid sid - refers to the id field in the acl_sid table.
