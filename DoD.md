@@ -7,5 +7,6 @@ Definition of "Done":
 * Create an feature issue on GitHub and set the right label etc. and update it if the work and PO review is done  <- if possible, not for screens
 * Comment your code (Java: http://www.oracle.com/technetwork/articles/java/index-137868.html, TypeScript: https://github.com/TypeStrong/typedoc, NodeJS: http://usejsdoc.org/) <- if possible 
 * Create documentation if possible under: https://github.com/bulktrade/SMSC/wiki/Docs
+* Create concept as sub task if possible
 
 Sub tasks has to be created for every DoD point.
