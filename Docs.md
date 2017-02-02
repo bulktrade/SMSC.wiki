@@ -80,7 +80,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/create</code></td>
+      <td><code>/rest/repository/users</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -104,7 +104,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users/create</code></td>
+      <td><code>curl -X POST -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users</code></td>
     </tr>
   </tbody>
 </table>
@@ -113,7 +113,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/update/:id</code></td>
+      <td><code>/rest/repository/users/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -125,11 +125,11 @@
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean]</code></td>
+      <td><strong>Required:</strong> <code>{ "username" : [alphanumeric], "password" : [alphanumeric], "salt" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "blocked" : [boolean]</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], created : [timestamp], "blocked" : [boolean] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "salt" : [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], created : [timestamp], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -137,7 +137,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users/update/1</code></td>
+      <td><code>curl -X PUT -H "Content-Type: application/json" -d '{ "username" : "Old Johnny", "password" : "john123456", "firstname" : "John", "surname" : "Forrester", "email" : "john@gmail.com", "active" : true, "blocked" : false }' http://localhost:8080/rest/repository/users/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -146,7 +146,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/findOne/:id</code></td>
+      <td><code>/rest/repository/users/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -162,7 +162,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] }</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -170,7 +170,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl http://localhost:8080/rest/repository/users/findOne/1</code></td>
+      <td><code>curl http://localhost:8080/rest/repository/users/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -179,7 +179,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/findAll</code></td>
+      <td><code>/rest/repository/users</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -195,7 +195,7 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>[{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] },...]</code></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong>  <code>[{ "id": [long], "username" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] },...]</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -203,7 +203,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl http://localhost:8080/rest/repository/users/findAll</code></td>
+      <td><code>curl http://localhost:8080/rest/repository/users</code></td>
     </tr>
   </tbody>
 </table>
@@ -212,7 +212,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/delete/:id</code></td>
+      <td><code>/rest/repository/users/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -236,73 +236,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -X DELETE http://localhost:8080/rest/repository/users/delete/1</code></td>
-    </tr>
-  </tbody>
-</table>
-#### Add role to user
-<table>
-  <tbody>
-    <tr>
-      <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/addRole</code></td>
-    </tr>
-    <tr>
-      <td><strong>Method</strong></td>
-      <td><code>GET</code></td>
-    </tr>
-    <tr>
-      <td><strong>URL Params</strong></td>
-      <td><strong>Required:</strong><code><code>userId=[long],roleId=[long]</code></td>
-    </tr>
-    <tr>
-      <td><strong>Data Params</strong></td>
-      <td>None</td>
-    </tr>
-    <tr>
-      <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] or role with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Sample Call</strong></td>
-      <td><code>curl -X GET http://localhost:8080/rest/repository/users/addRole?userId=1&roleId=2
-    </tr>
-  </tbody>
-</table>
-#### Remove role from user
-<table>
-  <tbody>
-    <tr>
-      <td><strong>URL</strong></td>
-      <td><code>/rest/repository/users/removeRole</code></td>
-    </tr>
-    <tr>
-      <td><strong>Method</strong></td>
-      <td><code>GET</code></td>
-    </tr>
-    <tr>
-      <td><strong>URL Params</strong></td>
-      <td><strong>Required:</strong><code><code>userId=[long],roleId=[long]</code></td>
-    </tr>
-    <tr>
-      <td><strong>Data Params</strong></td>
-      <td>None</td>
-    </tr>
-    <tr>
-      <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id": [long], "username" : [alphanumeric], "password" : [alphanumeric], "salt": [alphanumeric], "firstname" : [string], "surname" : [string], "email" : [email], "active" : [boolean], "created": [timestamp], "blocked" : [boolean] }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "User with id = [long] or role with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Sample Call</strong></td>
-      <td><code>curl -X GET http://localhost:8080/rest/repository/users/removeRole?userId=1&roleId=2
+      <td><code>curl -X DELETE http://localhost:8080/rest/repository/users/1</code></td>
     </tr>
   </tbody>
 </table>
@@ -676,7 +610,7 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code>/rest/repository/customers/delete/:id</code></td>
+      <td><code>/rest/repository/customers/:id</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
@@ -700,73 +634,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td>curl -X DELETE http://localhost:8080/rest/repository/customers/delete/1</td>
-    </tr>
-  </tbody>
-</table>
-#### Add user to customer
-<table>
-  <tbody>
-    <tr>
-      <td><strong>URL</strong></td>
-      <td><code>/rest/repository/customers/addUser</code></td>
-    </tr>
-    <tr>
-      <td><strong>Method</strong></td>
-      <td><code>GET</code></td>
-    </tr>
-    <tr>
-      <td><strong>URL Params</strong></td>
-      <td><strong>Required:</strong><code><code>customerId=[long],userId=[long]</code></td>
-    </tr>
-    <tr>
-      <td><strong>Data Params</strong></td>
-      <td>None</td>
-    </tr>
-    <tr>
-      <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id" : [long], "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "Customer with id = [long] or user with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Sample Call</strong></td>
-      <td><code>curl -X GET http://localhost:8080/rest/repository/users/addUser?customerId=1&userId=2
-    </tr>
-  </tbody>
-</table>
-#### Remove user from customer
-<table>
-  <tbody>
-    <tr>
-      <td><strong>URL</strong></td>
-      <td><code>/rest/repository/customers/removeUser</code></td>
-    </tr>
-    <tr>
-      <td><strong>Method</strong></td>
-      <td><code>GET</code></td>
-    </tr>
-    <tr>
-      <td><strong>URL Params</strong></td>
-      <td><strong>Required:</strong><code><code>customerId=[long],userId=[long]</code></td>
-    </tr>
-    <tr>
-      <td><strong>Data Params</strong></td>
-      <td>None</td>
-    </tr>
-    <tr>
-      <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong> 200 OK <br /> <strong>Content:</strong>  <code>{ "id" : [long], "customerId" : [double], "companyName" : [string], "street" : [string], "street2" : [string], "postcode" : [string], "country" : [string], "city" : [string], "vatid" : [double] }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Error Response</strong></td>
-      <td><strong>Code:</strong> 404 NOT FOUND <br /> <strong>Content:</strong>  <code>{ "message": "Customer with id = [long] or user with id = [long] was not found" }</code> <br /> OR <br /> <strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong>  <code>{ "message": "Unauthorized or token is expired. Please login with valid credentials" }</code></td>
-    </tr>
-    <tr>
-      <td><strong>Sample Call</strong></td>
-      <td><code>curl -X GET http://localhost:8080/rest/repository/users/removeUser?customerId=1&userId=2
+      <td>curl -X DELETE http://localhost:8080/rest/repository/customers/1</td>
     </tr>
   </tbody>
 </table>
