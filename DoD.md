@@ -8,5 +8,7 @@ Definition of "Done":
 * Comment your code (Java: http://www.oracle.com/technetwork/articles/java/index-137868.html, TypeScript: https://github.com/TypeStrong/typedoc, NodeJS: http://usejsdoc.org/) <- if possible 
 * Create documentation if possible under: https://github.com/bulktrade/SMSC/wiki/Docs
 * Create concept as sub task if possible
+* Check sonar report for your committed code: https://sonarqube.com/dashboard/index/io.smsc:smsc
+* Check test coverage for your committed code: https://codecov.io/gh/bulktrade/SMSC
 
 Sub tasks has to be created for every DoD point.
